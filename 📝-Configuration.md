@@ -12,7 +12,7 @@ If the same setting is present in both configuration files, the one in the worki
 
 ## List of available settings
 
-Please refer to the [example configuration file](./web3cli.example.yml) for a list of all settings that can be changed.
+Please refer to the [example configuration file](web3cli.example.yml) for a list of all settings that can be changed.
 
 ## Environment variables
 
@@ -24,7 +24,7 @@ For example, the `default_chain` settings can be overridden by setting the env v
 WEB3CLI_DEFAULT_CHAIN=avax w3 db chain get # output: avax
 ```
 
-## Edit configuration via the CLI
+## Edit configuration files
 
 You can edit the configuration files using `w3 config`.
 
