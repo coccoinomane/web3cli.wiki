@@ -12,7 +12,7 @@ If the same setting is present in both configuration files, the one in the worki
 
 ## List of available settings
 
-Please refer to the [example configuration file](web3cli.example.yml) for a list of all settings that can be changed.
+Please refer to the [example configuration file](/web3cli.example.yml) for a list of all settings that can be changed.
 
 ## Environment variables
 
