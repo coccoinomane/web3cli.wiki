@@ -1,5 +1,4 @@
-For most use-cases, you can use `web3cli` out of the box, without the need to customize it.
-There are some cases however that require changing the default configuration.
+`web3cli` should work out of the box for most cases. Sometimes however the need may arise to change its default behaviour. This is done by changing its configuration settings.
 
 ## How to change a setting
 
