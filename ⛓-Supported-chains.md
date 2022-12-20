@@ -5,6 +5,7 @@
 - `avax`: Avalanche C-Chain
 - `matic`: Polygon chain
 - `cro`: Cronos chain
+- `local`: Chain for local development
 
 Find the most updated list [here](https://github.com/coccoinomane/web3cli/blob/master/src/web3cli/core/seeds/chain_seeds.py).
 
