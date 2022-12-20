@@ -3,6 +3,7 @@
 - `eth`: Ethereum mainnet, the default one
 - `bnb`: Binance chain
 - `avax`: Avalanche C-Chain
+- `matic`: Polygon chain
 - `cro`: Cronos chain
 
 Find the most updated list [here](https://github.com/coccoinomane/web3cli/blob/master/src/web3cli/core/seeds/chain_seeds.py).
