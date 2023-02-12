@@ -13,7 +13,7 @@
 
 # 3. Enable `w3` shorthand
 
-If everything went fine, you should be able to run web3cli using the syntax `python -m web3cli.main <command>`. But we are not born for suffering, so maybe it's better to use the shorthand `w3 <command>`. To be able to do so:
+If everything went fine, you should be able to run web3cli using the syntax `python -m web3cli.main <command>`. But we are not born for suffering, so let's enable the shorthand `w3 <command>`:
 
 1. In PowerShell, run `python -m site --user-site`, and copy the output. It should be something like this:
    ```
