@@ -7,7 +7,7 @@
 
 # 2. Install web3cli
 
-1. Open PowerShell and run `pip3 install -U web3cli`.
+1. Open PowerShell and run `pip install -U web3cli`.
 1. Wait a minute or two while web3cli is installed. There might be some yellow warnings complaining about the path: ignore them.
 1. If you run `python -m web3cli.main`, you should see the list of web3cli commands.
 
