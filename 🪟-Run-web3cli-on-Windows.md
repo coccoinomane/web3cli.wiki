@@ -21,8 +21,8 @@ If everything went fine, you should be able to run web3cli using the syntax `pyt
    ```
 1. Open the Windows menu and start typing the word "environment". The first result should be "Edit the environment variables": click on it.
 1. Locate the "Path" variable in the window, and double click on it.
-1. A new window will appear with the content of the "Path variable". We are going to add a new one: click on "New".
-1. Write in the row the output of the command `python -m site --user-site`, with a slight modification: replace the `site-packages` piece at the end with `Scripts`. It should look like:
+1. A new window will appear with the content of the "Path variable". Let's click on "New" to add a new element to the variable.
+1. Write in the row the output of the command `python -m site --user-site`, the one you copied before, with a slight modification: replace the `site-packages` piece at the end with `Scripts`. It should look something like this:
    ```
    C:\Users\username\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbw1q2kfra8c3\LocalCache\local-packages\Python310\Scripts
    ``` 
