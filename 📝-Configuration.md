@@ -21,7 +21,7 @@ All settings can be overridden via environment variables.
 For example, the `default_chain` settings can be overridden by setting the env variable `WEB3CLI_DEFAULT_CHAIN`:
 
 ```bash
-WEB3CLI_DEFAULT_CHAIN=avax w3 db chain get # output: avax
+WEB3CLI_DEFAULT_CHAIN=avax w3 chain get # output: avax
 ```
 
 ## Edit configuration files
