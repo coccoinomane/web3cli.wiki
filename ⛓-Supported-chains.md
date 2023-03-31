@@ -11,12 +11,12 @@ Find the most updated list [here](https://github.com/coccoinomane/web3cli/blob/m
 
 ## Add more chains
 
-- To add an EVM-compatible chain with one or more RPCs, use `w3 db chain add`
-- To list available chains with `w3 db chain list`
-- Full command list: `w3 db chain --help`
+- To add an EVM-compatible chain with one or more RPCs, use `w3 chain add`
+- To list available chains with `w3 chain list`
+- Full command list: `w3 chain --help`
 
 ## Manage RPCs
 
 ```
-w3 db rpc --help
+w3 rpc --help
 ```
