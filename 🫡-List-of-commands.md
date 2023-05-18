@@ -1,10 +1,12 @@
-This is the output of `w3 --help`:
+Please find below the list of available commands.  To see what you can do with each command, run `w3 <command> --help`.
 
 | Command             | Description |
 | - | - |
+| w3 keyfile             | create and read JSON keyfiles, like the ones used by geth, brownie, ape, etc |
 | w3 token               | transfer and approve tokens |
 | w3 abi                 | extract info about a contract's functions and events |
 | w3 tx                  | fetch transactions from the blockchain |
+| w3 app-key             | create the application key | 
 | w3 key                 | handle passwords and application keys |
 | w3 contract            | add, list or delete contracts |
 | w3 history             | add, list or delete transactions to the transaction history |
@@ -25,6 +27,4 @@ This is the output of `w3 --help`:
 | w3 transact            | Execute a function in the given smart contract and, by default, return the transaction hash. This will cost gas and write to the blockchain, unless the --dry-run or --call flags are used. To send tokens, please use `w3 send` as it is easier to use. To see the list of functions in a given contract, run `w3 abi functions <contract>`. |
 | w3 swap                | Swap tokens using a DEX |
 
-To see what you can do with each command, run:
 
-- `w3 <sub-command> --help`
