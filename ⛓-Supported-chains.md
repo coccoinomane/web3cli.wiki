@@ -17,8 +17,6 @@ Find the most updated list [here](https://github.com/coccoinomane/web3cli/blob/m
 - To list available chains with `w3 chain list`
 - Full command list: `w3 chain --help`
 
-## Manage RPCs
+## Use a custom RPC
 
-```
-w3 rpc --help
-```
+Use the `--rpc` flag, see README for more details.
