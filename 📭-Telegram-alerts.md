@@ -21,7 +21,7 @@ To send Telegram notifications to more than one user, using same bot:
 
 1. Create a group chat with the other person.
 1. Add the bot to that chat group.
-1. Configure the bot with the chat ID of the chat group.
+1. Configure web3cli with the chat ID of the chat group: `w3 config set telegram_chat_id 1234567890`
 
 ## Credits
 
