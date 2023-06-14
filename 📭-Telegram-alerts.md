@@ -4,7 +4,7 @@ Use `w3 subscribe --tg` to receive Telegram alerts every time something happens 
 
 1. Open Telegram and enter `@Botfather` in the search tab, then select the Botfather bot.
 1. Click on START, then type `/newbot`.  You will need to choose a name and a username for your bot.
-1. Take note of your token value and store it in web3cli: `w3 config set telegram_api_key 11112222:AAASBBBSDASD`.
+1. Take note of your token value and store it in web3cli: `w3 config set telegram_api_key 11112222:AAASBBBSDASD`.  **Do not share your token with anybody!**
 1. Enter `@your_newly_created_bot_username` in the search tab and select your bot.  Then click on START to subscribe to the bot.
 
 ## 2. Send notifications to yourself
