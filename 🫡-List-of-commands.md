@@ -29,7 +29,7 @@ Please find below the list of available commands.  To see what you can do with e
 | w3 send                | Send a coin or token to the given address, and show the transaction hash |
 | w3 call                | Simulate calling a function in the given smart contract using eth_call, and return the function output. This will not cost gas nor write to the blockchain. To see the list of functions in a given contract, run `w3 abi functions <contract>`. |
 | w3 transact            | Execute a function in the given smart contract and, by default, return the transaction hash. This will cost gas and write to the blockchain, unless the --dry-run or --call flags are used. To send tokens, please use `w3 send` as it is easier to use. To see the list of functions in a given contract, run `w3 abi functions <contract>`. |
-
+| w3 compound-v2         | Interact with the Compound V2 lending protocol (https://docs.compound.finance/v2/).  It also works with Compound forks, like Eralend on zkSync Era. Requires a Compound pool contract: create one with `w3 contract add <name> <pool address> --type compound_v2_pool`. |
 
 
 
