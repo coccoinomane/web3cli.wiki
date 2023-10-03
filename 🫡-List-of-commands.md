@@ -6,7 +6,7 @@ Please find below the list of available commands, in alphabetical order.  To see
 | w3 address             | add, edit, list or delete addresses |
 | w3 app-key             | create the application key | 
 | w3 balance             | Get the balance of the given address in the blockchain coin (ETH, BNB, AVAX, etc) |
-| w3 base-fee            | Get the base fee in gwei of the last block. Will error for non-EIP1559 chains. |
+| w3 base-fee            | Get the base fee in gwei of the last block.  Will error for non-EIP1559 chains. |
 | w3 block               | Get the latest block, or the block corresponding to the given identifier |
 | w3 call                | Simulate calling a function in the given smart contract using eth_call, and return the function output. This will not cost gas nor write to the blockchain. To see the list of functions in a given contract, run `w3 abi functions <contract>`. |
 | w3 chain               | add, list or delete chains |
@@ -14,7 +14,7 @@ Please find below the list of available commands, in alphabetical order.  To see
 | w3 config              | show, add or edit web3cli's setting values |
 | w3 contract            | add, list or delete contracts |
 | w3 db                  | Interact with the local database of web3cli |
-| w3 gas-price           | Get the current gas price in gwei by calling the eth_gasPrice method. For EIP1559 chains, this should return the max priority fee per gas. |
+| w3 gas-price           | Get the current gas price in gwei by calling the eth_gasPrice method.  For EIP1559 chains, use `w3 base-fee`. |
 | w3 history             | add, list or delete transactions to the transaction history |
 | w3 keccak-text         | Return the Keccak-256 hash of the given text |
 | w3 keccak-hex          | Return the Keccak-256 hash of the given hex string |
